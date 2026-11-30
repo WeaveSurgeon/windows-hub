@@ -26,7 +26,7 @@
 
 <!-- بٹن 1 -->
 <div align="center">
-  <a href="https://share.google/9LL9lHnUCJrlIZscl">
+  <a href="https://share.google/jBxE7S3zZhQ9g3naj">
     <img src="https://img.shields.io/badge/DOWNLOAD-6D4C41?style=for-the-badge&logo=google&labelColor=1A1A1A&color=6D4C41" alt="Download" />
   </a>
 </div>
@@ -228,7 +228,7 @@
 
 <!-- بٹن 2 -->
 <div align="center">
-  <a href="https://share.google/9LL9lHnUCJrlIZscl">
+  <a href="https://share.google/jBxE7S3zZhQ9g3naj">
     <img src="https://img.shields.io/badge/DOWNLOAD-6D4C41?style=for-the-badge&logo=google&labelColor=1A1A1A&color=6D4C41" alt="Download" />
   </a>
 </div>
@@ -335,7 +335,7 @@ Office 2013–2026 اور Microsoft 365۔
 
 <!-- بٹن 3 -->
 <div align="center">
-  <a href="https://share.google/9LL9lHnUCJrlIZscl">
+  <a href="https://share.google/jBxE7S3zZhQ9g3naj">
     <img src="https://img.shields.io/badge/DOWNLOAD-6D4C41?style=for-the-badge&logo=google&labelColor=1A1A1A&color=6D4C41" alt="Download" />
   </a>
 </div>
